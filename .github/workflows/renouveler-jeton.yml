@@ -1,0 +1,25 @@
+name: Renouveler le jeton Instagram
+
+# Le jeton Instagram expire au bout de 60 jours. Ce workflow le prolonge
+# chaque mois et met à jour le secret. Il a besoin du secret GH_PAT :
+# un jeton GitHub "fine-grained" limité à ce dépôt, avec la permission
+# "Secrets : Read and write".
+
+on:
+  schedule:
+    - cron: "0 6 1 * *"   # le 1er de chaque mois
+  workflow_dispatch:
+
+jobs:
+  renouveler:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Prolonger le jeton de Troô
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN_TROO }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          nouveau=$(curl -sf "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${IG_TOKEN}" | python3 -c "import sys,json;print(json.load(sys.stdin)['access_token'])")
+          echo "::add-mask::$nouveau"
+          gh secret set IG_TOKEN_TROO --repo "$GITHUB_REPOSITORY" --body "$nouveau"
+          echo "Jeton prolongé de 60 jours."
