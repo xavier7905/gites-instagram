@@ -5,8 +5,7 @@
 
 - **Nom du gîte** : Les Iris de Trôo, gîte troglodytique classé 4 étoiles « Meublé de Tourisme »
 - **Adresse** : 31, rue Haute, 41800 Troo
-- **Capacité** : 2 à 4 personnes, 2 lits en 160 x 200, 2 salles d'eau avec douche à l'italienne, WC séparés
-  - Nombre de chambres : (à préciser)
+- **Capacité** : 2 à 4 personnes, 2 grandes chambres avec chacune un lit en 160 x 200, sa propre salle d'eau (douche à l'italienne) et ses propres WC
 - **Points forts** :
   - Habitat creusé dans la roche, calme absolu, température naturellement agréable toute l'année
   - Salon avec poêle à bois (bois fourni à volonté), coin repas
