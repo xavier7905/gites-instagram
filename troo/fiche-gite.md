@@ -8,7 +8,7 @@
 - **Capacité** : 2 à 4 personnes, 2 grandes chambres avec chacune un lit en 160 x 200, sa propre salle d'eau (douche à l'italienne) et ses propres WC
 - **Points forts** :
   - Habitat creusé dans la roche, calme absolu, température naturellement agréable toute l'année
-  - Salon avec poêle à bois (bois fourni à volonté), coin repas
+  - Salon avec poêle à granulés (granulés fournis), coin repas
   - Plancha, terrasse et deux jardins
   - Village labellisé « Petites cités de caractère »
 - **Séjours mis en avant** : escapade en amoureux, famille, demande en mariage, Saint-Valentin
