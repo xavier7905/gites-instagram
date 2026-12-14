@@ -18,7 +18,7 @@
   - Vallée du Loir, balades à pied et à vélo (« Le Loir à vélo »), vignobles des Coteaux du Vendômois
   - Châteaux de la Loire à environ 1 h
 - **Ton souhaité sur Instagram** : chaleureux, romantique, bien-être (ton actuel du site, à confirmer)
-- **Compte Instagram** : @ (à compléter)
+- **Compte Instagram** : @les_iris_de_troo
 - **Réservation** : widget Holidu sur le site
 - **Contact** : +33 7 86 73 58 38, notremajordhome.troo@gmail.com
 - **Tarifs** : (à préciser)
