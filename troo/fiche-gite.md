@@ -21,4 +21,5 @@
 - **Compte Instagram** : @les_iris_de_troo
 - **Réservation** : widget Holidu sur le site
 - **Contact** : +33 7 86 73 58 38, notremajordhome.troo@gmail.com
-- **Tarifs** : (à préciser)
+- **Tarifs** : variables selon les dates, affichés dans le widget Holidu (fourchette à préciser)
+- **Conditions** : annulation gratuite (mentionnée dans le widget Holidu)
