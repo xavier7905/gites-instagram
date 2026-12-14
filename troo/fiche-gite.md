@@ -12,11 +12,13 @@
   - Plancha, terrasse et deux jardins
   - Village labellisé « Petites cités de caractère »
 - **Séjours mis en avant** : escapade en amoureux, famille, demande en mariage, Saint-Valentin
-- **Activités et lieux autour** (à vérifier) :
-  - Troô : collégiale Saint-Martin, puits qui parle, butte et panorama sur la vallée, rues troglodytiques
-  - Lavardin (« Plus beaux villages de France »), Montoire-sur-le-Loir, Vendôme
-  - Vallée du Loir, balades à pied et à vélo (« Le Loir à vélo »), vignobles des Coteaux du Vendômois
-  - Châteaux de la Loire à environ 1 h
+- **Activités et lieux autour** (source : livret d'accueil, voir livret-accueil.md) :
+  - À pied dans Trôo : Puits qui Parle, collégiale Saint-Martin, Butte de Trôo (panorama sur la vallée du Loir)
+  - Grotte Pétrifiante, Cave Yuccas (écomusée troglodytique)
+  - ResTrôo de la cave du vigneron (avril à septembre), Guinguette de Trôo au bord du Loir (été)
+  - Marché de Montoire-sur-le-Loir le samedi matin
+  - Autour, idées de Claude (à vérifier) : Lavardin, Vendôme, Le Loir à vélo, châteaux de la Loire
+- **Spécialités locales** : vins de Jasnières et des Coteaux du Loir (pineau d'Aunis), chèvre, rillettes, charcuteries
 - **Ton souhaité sur Instagram** : chaleureux, romantique, bien-être (ton actuel du site, à confirmer)
 - **Compte Instagram** : @les_iris_de_troo
 - **Réservation** : widget Holidu sur le site
