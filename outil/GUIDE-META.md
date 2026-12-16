@@ -1,5 +1,10 @@
 # Brancher Instagram (environ 15 minutes, une seule fois par compte)
 
+## 0. Compte Facebook (obligatoire pour Meta, une seule fois)
+Créez un compte sur https://www.facebook.com/r.php avec votre email. Il ne sert qu'à accéder
+à l'espace développeur : pas besoin de page, de photo ni d'amis, et rien n'y sera publié.
+Pensez à activer la double authentification (Paramètres > Espace comptes > Mot de passe et sécurité).
+
 ## 1. Compte Instagram en mode Professionnel
 Dans l'application Instagram : Paramètres > Type de compte et outils > Passer à un compte professionnel.
 
